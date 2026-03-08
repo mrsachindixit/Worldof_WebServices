@@ -6,23 +6,20 @@ World of Web Service
 By Sachin Dixit
 
 
-![](assets/images/slide-1-img.jpg)
 
 
-## Slide 2
-
-Basics 
+## Basics 
 
 
-Services   
-Web Services   
-Interface   
-API   
-Conways Law  
-SOA   
-Services bus ESB  
-Events hub  
-EIP (list them)   
+- Services   
+- Web Services   
+- Interface   
+- API   
+- Conways Law  
+- SOA   
+- Services bus ESB  
+- Events hub  
+- EIP (list them)   
   
 What is the definition of above ? and what is the difference ?
 
@@ -30,107 +27,90 @@ What is the definition of above ? and what is the difference ?
 ![](assets/images/slide-2-img.png)
 
 
-## Slide 3
-
-Basics again
+## Basics again
 
 
 ![](assets/images/slide-3-img.png)
 
 
-## Slide 4
-
-2-Tier Architecture
+## 2-Tier Architecture
 
 
-‹#›
 
 
-Client Tier  
-The user interface and application programs are run on client side  
-Data Tier  
-Database server  
+- Client Tier  
+	- The user interface and application programs are run on client side  
+- Data Tier  
+	- Database server  
   
-Advantages   
-Fast and easy to implement  
-Communication Faster  
-Suitable where business rules/logic/operations are static   
-Disadvantages  
-Performance degrade with scale   
-Data integrity due to race conditions  
+- Advantages   
+	- Fast and easy to implement  
+	- Communication Faster  
+	- Suitable where business rules/logic/operations are static   
+- Disadvantages  
+	- Performance degrade with scale   
+	- Data integrity due to race conditions  
 
 
 
 ![](assets/images/slide-4-img.jpg)
 
 
-## Slide 5
-
-3-Tier Architecture
+## 3-Tier Architecture
 
 
-‹#›
-
-
-Presentation tier  
-Represents the clients.  
-HTML,CSS,JavaScript (React/Angular/Vue)  
-Business/Application tier   
-Acts as an intermediary for partially processed data , hold application logic.  
-Spring , .Net , Javascript with NodeJs    
-Data tier   
-Database server.  
-MySQL , MongoDB, SQLite,PostgreSQL  
+- Presentation tier  
+	- Represents the clients.  
+	- HTML,CSS,JavaScript (React/Angular/Vue)  
+- Business/Application tier   
+	- Acts as an intermediary for partially processed data , hold application logic.  
+	- Spring , .Net , Javascript with NodeJs    
+- Data tier   
+	- Database server.  
+	- MySQL , MongoDB, SQLite,PostgreSQL  
 
 
 
 ![](assets/images/slide-5-img.jpg)
 
 
-## Slide 6
-
-3-Tier Architecture Continued..
+## 3-Tier Architecture Continued..
 
 
-‹#›
 
 
-Advantages  
-Scalability – Each tier can scale horizontally  
-High degree of flexibility in deployment   
-Better performance – caching at presentation tier  
-Improved data integrity  
-Improved security  
-Make use of distributed computing  
+
+- Advantages  
+	- Scalability – Each tier can scale horizontally  
+	- High degree of flexibility in deployment   
+	- Better performance – caching at presentation tier  
+	- Improved data integrity  
+	- Improved security  
+	- Make use of distributed computing  
   
-Disadvantages  
-Increased complexity of implementation  
-Increased Teams and Efforts   
-Complicate Observability
+- Disadvantages  
+	- Increased complexity of implementation  
+	- Increased Teams and Efforts   
+	- Complicate Observability
 
 
-## Slide 7
-
-3-Tier Architectures : Monolith Vs Microservices
+## 3-Tier Architectures : Monolith Vs Microservices
 
 
-‹#›
 
 
 ![](assets/images/slide-7-img.jpg)
 
 
-## Slide 8
-
-N tier Era
+## N tier Era
 
 
-Logical Layers  
-Physical Tiers  
-Clustered Scalability   
-VM compatible   
-Mostly Fast but entangled  
-PM syndrome !   
+- Logical Layers  
+- Physical Tiers  
+- Clustered Scalability   
+- VM compatible   
+- Mostly Fast but entangled  
+- PM syndrome !   
   
 Credit : https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier
 
@@ -141,21 +121,21 @@ Credit : https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-
 ![](assets/images/slide-8-img.png)
 
 
-## Slide 9
-
-What is SOAP?  
-SOAP (Simple Object Access Protocol) is a lightweight protocol intended for exchanging structured information in a decentralized, distributed environment.  
-SOAP uses XML technologies to define an extensible messaging framework, which provides a message construct that can be exchanged over a variety of underlying protocols.  
-The framework has been designed to be independent of any particular programming model and other implementation-specific semantics.  
-SOAP is a way for a program running in one operating system to communicate with a program running in either the same or a different operating system, using HTTP (or any other transport protocol) and XML.  
+## What is SOAP?  
+- SOAP (Simple Object Access Protocol) is a lightweight protocol intended for exchanging structured information in a decentralized, distributed environment.  
+- SOAP uses XML technologies to define an extensible messaging framework, which provides a message construct that can be exchanged over a variety of underlying protocols.  
+- The framework has been designed to be independent of any particular programming model and other implementation-specific semantics.  
+- SOAP is a way for a program running in one operating system to communicate with a program running in either the same or a different operating system, using HTTP (or any other transport protocol) and XML.  
 
 
 
-## Slide 10
-
-What is SOAP? Continued..  
-SOAP is interoperable:i.e. SOAP can be used over any transport protocol such as TCP, HTTP, SMTP.  
-SOAP is independent:SOAP allows for any programming model and is not tied to RPC.SOAP defines a model for processing individual, one-way messages.SOAP also allows for any number of message exchange patterns (MEPs).  
+## What is SOAP? Continued..  
+- SOAP is interoperable:
+- 	i.e. SOAP can be used over any transport protocol such as TCP, HTTP, SMTP.  
+- SOAP is independent:
+  	- SOAP allows for any programming model and is not tied to RPC.
+  	- SOAP defines a model for processing individual, one-way messages.
+  	- SOAP also allows for any number of message exchange patterns (MEPs).  
   
 One-Way Message:  
 
@@ -164,24 +144,24 @@ One-Way Message:
 ![](assets/images/slide-10-img.png)
 
 
-## Slide 11
-
-What is SOAP? Continued..  
+## What is SOAP? Continued..  
   
-Request/Response  
+- Request/Response  
   
-SOAP Message FormatSOAP message consists of three parts:1.SOAP Envelope: defines an overall framework for expressing what is in a message and who should deal with it.2.SOAP Header (optional): The Header element is a generic container for control information.3.SOAP Body: The Body element represents the message payload.  
+- SOAP Message FormatSOAP message consists of three parts:
+- 1.SOAP Envelope: defines an overall framework for expressing what is in a message and who should deal with it.
+- 2.SOAP Header (optional): The Header element is a generic container for control information.
+- 3.SOAP Body: The Body element represents the message payload.  
 
 
 
 ![](assets/images/slide-11-img.png)
 
 
-## Slide 12
-
-What is SOAP? Continued..  
-SOAP in Code:  
-SOAP Message Embedded in HTTP Request:  
+## What is SOAP? Continued..  
+- SOAP in Code:  
+- SOAP Message Embedded in HTTP Request:  
+```
 <SOAP-ENV:Envelope  
   xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"  
   SOAPENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">  
@@ -192,11 +172,10 @@ What is SOAP? Continued..
    </SOAP-ENV:Body>  
 </SOAP-ENV:Envelope>
 
-
-## Slide 13
-
-What is SOAP? Continued..  
+```
+## What is SOAP? Continued..  
 SOAP Message Embedded in HTTP Response:  
+```
 <SOAP-ENV:Envelope  
   xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"  
   SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/"/>  
@@ -207,187 +186,167 @@ SOAP Message Embedded in HTTP Response:
    </SOAP-ENV:Body>  
 </SOAP-ENV:Envelope>  
 
-
-## Slide 14
-
-Why Spring Remoting?
+```
+## Why Spring Remoting?
 
 
-In some cases, we need to decompose a system into several processes, each taking responsibility for a different aspect of our application.   
-In these scenarios is not uncommon that one of the processes needs to synchronously get data from another one.  
-The Spring Framework offers a range of tools comprehensively called Spring Remoting that allows us to invoke remote services as if they were, at least to some extent, available locally.  
+- In some cases, we need to decompose a system into several processes, each taking responsibility for a different aspect of our application.   
+- In these scenarios is not uncommon that one of the processes needs to synchronously get data from another one.  
+- The Spring Framework offers a range of tools comprehensively called Spring Remoting that allows us to invoke remote services as if they were, at least to some extent, available locally.  
 
 
 
-## Slide 15
-
-What is Spring Remoting?  
-The Spring approach to HTTP Remoting allows clients to communicate with the Spring-hosted server code via HTTP without the client code requiring any knowledge of HTTP being used.  
-Instead, the client Java code only "sees" normal business-related Java objects (usually interfaces) rather than HTTP-specific objects.  
-Spring HTTP Remoting generally requires Spring and Java on both the server side and client side.  
-However, if those two requirements can be met, Spring HTTP Remoting is easily applied.  
+## What is Spring Remoting?  
+- The Spring approach to HTTP Remoting allows clients to communicate with the Spring-hosted server code via HTTP without the client code requiring any knowledge of HTTP being used.  
+- Instead, the client Java code only "sees" normal business-related Java objects (usually interfaces) rather than HTTP-specific objects.  
+- Spring HTTP Remoting generally requires Spring and Java on both the server side and client side.  
+- However, if those two requirements can be met, Spring HTTP Remoting is easily applied.  
   
 The following steps allow HTTP communication between Spring-hosted clients and servers.  
-Create or use an existing Spring bean that typically implements a Java interface.  
-Create the Spring XML configuration file for associating the bean created in step #1 with a Spring application context.  
+- Create or use an existing Spring bean that typically implements a Java interface.  
+- Create the Spring XML configuration file for associating the bean created in step #1 with a Spring application context.  
 
 
 
-## Slide 16
-
-What is Spring Remoting? Continued..  
+## What is Spring Remoting? Continued..  
   
-Create or add to web.xml file.This third step is the first step that is more particular to Spring HTTP Remoting, but is still generally applicable with Spring MVC framework. This step includes adding the servlet class and URL mappings. The most important part of this step is to specify the Spring DispatcherServlet.  
-Create the Spring-specific servlet context file.This XML name is prescribed by the convention of servlet name followed by a hypen and the word servlet. In other words, if the servlet was called "somewebthing" in the web.xml file, this Spring servlet configuration file would be called somewebthing-servlet.xml. This file contains the configuration for the HttpInvokerServiceExporter and URL mapping information.
+- Create or add to web.xml file.This third step is the first step that is more particular to Spring HTTP Remoting, but is still generally applicable with Spring MVC framework. This step includes adding the servlet class and URL mappings. The most important part of this step is to specify the Spring DispatcherServlet.  
+- Create the Spring-specific servlet context file.This XML name is prescribed by the convention of servlet name followed by a hypen and the word servlet. In other words, if the servlet was called "somewebthing" in the web.xml file, this Spring servlet configuration file would be called somewebthing-servlet.xml. This file contains the configuration for the HttpInvokerServiceExporter and URL mapping information.
 
 
-## Slide 17
-
-What is Spring Remoting? Continued..  
+## What is Spring Remoting? Continued..  
 Spring framework supports following remoting technologies:  
-Remote Method Invocation (RMI)  
-Spring's HTTP invoker  
-Hessian  
-Burlap  
-JAX-RPC (J2EE 1.4 API)  
-JAX-WS (Java EE 5 and Java EE 6 API)  
-JMS  
+- Remote Method Invocation (RMI)  
+- Spring's HTTP invoker  
+- Hessian  
+- Burlap  
+- JAX-RPC (J2EE 1.4 API)  
+- JAX-WS (Java EE 5 and Java EE 6 API)  
+- JMS  
   
 
 
 
-## Slide 18
-
-What is JAX-WS?  
+## What is JAX-WS?  
   
-Java™ API for XML-Based Web Services (JAX-WS) is the next generation web services programming model complimenting the foundation provided by the Java API for XML-based RPC (JAX-RPC) programming model.  
-Using JAX-WS, development of web services and clients is simplified with more platform independence for Java applications by the use of dynamic proxies and Java annotations.  
-JAX-WS is a programming model that simplifies application development through support of a standard, annotation-based model to develop web service applications and clients.  
+- Java™ API for XML-Based Web Services (JAX-WS) is the next generation web services programming model complimenting the foundation provided by the Java API for XML-based RPC (JAX-RPC) programming model.  
+- Using JAX-WS, development of web services and clients is simplified with more platform independence for Java applications by the use of dynamic proxies and Java annotations.  
+- JAX-WS is a programming model that simplifies application development through support of a standard, annotation-based model to develop web service applications and clients.  
 
 
 
-## Slide 19
-
-What is JAX-WS? Continued..Annotations  
-JAX-WS provides support for annotating Java classes with metadata to indicate that the Java class is a Web service.  
-JAX-WS supports the use of annotations based on the Metadata Facility for the Java Programming Language (JSR 175) specification, the Web Services Metadata for the Java Platform (JSR 181) specification and annotations defined by the JAX-WS 2.2 specification.  
-For example, you can embed a simple @WebService tag in the Java source to expose the bean as a web service.@WebServicepublic class QuoteBean implements StockQuote {​   	  public float getQuote(String sym) {​ ... }}​  
-The @WebService annotation tells the server runtime environment to expose all public methods on that bean as a web service.
-
-
-## Slide 20
-
-REST (Representational State Transfer) 
-
-
-REST is an architectural style for designing web based applications  
-It defines a set of guidelines/constraints applied to elements within the architecture 
+## What is JAX-WS? Continued..Annotations  
+- JAX-WS provides support for annotating Java classes with metadata to indicate that the Java class is a Web service.  
+- JAX-WS supports the use of annotations based on the Metadata Facility for the Java Programming Language (JSR 175) specification, the Web Services Metadata for the Java Platform (JSR 181) specification and annotations defined by the JAX-WS 2.2 specification.  
+- For example, you can embed a simple @WebService tag in the Java source to expose the bean as a web service.
+```
+@WebService
+public class QuoteBean implements StockQuote
+{​   	  public float getQuote(String sym) {​ ... }
+}​
+```
+- The @WebService annotation tells the server runtime environment to expose all public methods on that bean as a web service.
 
 
-## Slide 21
-
-REST Constraints
+## REST (Representational State Transfer) 
 
 
-Client Server  
-A client sends request to the server and server responds with a response  
-Advantages:  
-Separation of concern  
-Design Trade-off:  
-Centralized Architecture  
-Stateless  
-Each request from client to server must contain all the information necessary to understand the request  
-Advantages:  
-Simplifies Implementation  
-Design Trade-off:  
-Reduced network performance  
+- REST is an architectural style for designing web based applications  
+- It defines a set of guidelines/constraints applied to elements within the architecture 
+
+
+## REST Constraints
+
+
+- Client Server  
+- A client sends request to the server and server responds with a response  
+- Advantages:  
+	- Separation of concern  
+- Design Trade-off:  
+	- Centralized Architecture  
+- Stateless  
+	- Each request from client to server must contain all the information necessary to understand the request  
+- Advantages:  
+	- Simplifies Implementation  
+	- Design Trade-off:  
+	- Reduced network performance  
    
   
 
 
 
-## Slide 22
-
-REST Constraints
+## REST Constraints
 
 
-Cache  
-In order to improve network efficiency, cache constraints require that data within a response to a request be labelled as cacheable or non-cacheable  
-Advantages:  
-Can partially or completely eliminate some interactions  
-Design Trade-off:  
-Decreased reliability  
-Uniform Interface  
-Every service needs to use the http interface the same way  
-For e.g. GET requests to get or read something and this should be same across the internet   
-Advantages:  
-Maintains Uniformity, Implementation is decoupled from the API  
-Design Trade-off:  
-Might degrade efficiency  
+- Cache  
+	- In order to improve network efficiency, cache constraints require that data within a response to a request be labelled as cacheable or non-cacheable  
+- Advantages:  
+	- Can partially or completely eliminate some interactions  
+- Design Trade-off:  
+	- Decreased reliability  
+- Uniform Interface  
+	- Every service needs to use the http interface the same way  
+	  	- For e.g. GET requests to get or read something and this should be same across the internet   
+- Advantages:  
+	- Maintains Uniformity, Implementation is decoupled from the API  
+- Design Trade-off:  
+	- Might degrade efficiency  
    
   
 
 
 
-## Slide 23
-
-Uniformity Guiding Principles
+## Uniformity Guiding Principles
 
 
-Identification of resources  
-Every resource on internet should be identified by unique identifier by an URI  
-Advantages:  
-Decoupled from the implementation and the format of the response  
-Resource Manipulation  
-Client should have ability to manipulate representation of resource  
-Advantages:  
-Decoupling of representation of resource from the URI (Giving ability of choosing formats to client)  
+- Identification of resources  
+	- Every resource on internet should be identified by unique identifier by an URI  
+	- Advantages:  
+	- Decoupled from the implementation and the format of the response  
+- Resource Manipulation  
+	- Client should have ability to manipulate representation of resource  
+	- Advantages:  
+- Decoupling of representation of resource from the URI (Giving ability of choosing formats to client)  
   
   
 
 
 
-## Slide 24
-
-Uniformity Guiding Principles
+## Uniformity Guiding Principles
 
 
-Self-Descriptive messages  
-To keep communication stateless, need to send all the necessary information that can self describe request as well as state of the resource. E.g. Method types, HTTP headers can help to keep the communication stateless   
-Advantages:  
-Simplifies implementation and APIs  
-HATEOAS  
-Response of API or state of resources should include links to other related resources  
-Advantages:  
-Clients don’t require to remember all the URIs  
+- Self-Descriptive messages  
+	- To keep communication stateless, need to send all the necessary information that can self describe request as well as state of the resource. E.g. Method types, HTTP headers can help to keep the communication stateless   
+- Advantages:  
+	- Simplifies implementation and APIs  
+- HATEOAS  
+	- Response of API or state of resources should include links to other related resources  
+- Advantages:  
+	- Clients don’t require to remember all the URIs  
   
   
 
 
 
-## Slide 25
-
-REST Constraints
+## REST Constraints
 
 
-Layered System  
-Each layer has a set of defined responsibilities/functionalities. Each layer responds to only the layer above  
-Advantages:  
-Separation of concern, Loosely coupled, can be evolved separately  
-Design Trade-off:  
-Low Performance, adds latency  
-Code-On demand  
-Only optional constraint  
-Server sends executable software code to the client  
+- Layered System  
+	- Each layer has a set of defined responsibilities/functionalities. Each layer responds to only the layer above  
+	- Advantages:  
+		- Separation of concern, Loosely coupled, can be evolved separately  
+	- Design Trade-off:  
+		- Low Performance, adds latency  
+- Code-On demand  
+	- Only optional constraint  
+	- Server sends executable software code to the client  
   
    
   
 
 
 
-## Slide 26
-
-REST Resource Naming Guide  
+## REST Resource Naming Guide  
   
 
 
