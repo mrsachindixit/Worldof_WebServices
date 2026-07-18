@@ -18,13 +18,13 @@
 
 *What is the definition of the above? And what is the difference?*
 
-![Enterprise Integration Patterns overview](assets/images/slide-2-img1.png)
+<img width="720" alt="Enterprise Integration Patterns overview" src="assets/images/slide-2-img1.png">
 
 ## Basics Again
 
 The OSI Model.
 
-![OSI Model layers](assets/images/slide-3-img1.png)
+<img width="620" alt="OSI Model layers" src="assets/images/slide-3-img1.png">
 
 ## 2-Tier Architecture
 
@@ -40,7 +40,7 @@ The OSI Model.
   - Performance degrades with scale
   - Data integrity issues due to race conditions
 
-![2-tier architecture diagram](assets/images/slide-4-img1.jpg)
+<img width="520" alt="2-tier architecture diagram" src="assets/images/slide-4-img1.jpg">
 
 ## 3-Tier Architecture
 
@@ -54,7 +54,7 @@ The OSI Model.
   - Database server.
   - MySQL, MongoDB, SQLite, PostgreSQL
 
-![3-tier architecture diagram](assets/images/slide-5-img1.jpg)
+<img width="680" alt="3-tier architecture diagram" src="assets/images/slide-5-img1.jpg">
 
 ## 3-Tier Architecture Continued
 
@@ -72,7 +72,7 @@ The OSI Model.
 
 ## 3-Tier Architectures: Monolith vs Microservices
 
-![Monolithic architecture vs Microservices architecture](assets/images/slide-7-img1.jpg)
+<img width="680" alt="Monolithic architecture vs Microservices architecture" src="assets/images/slide-7-img1.jpg">
 
 ## N-Tier Era
 
@@ -85,9 +85,9 @@ The OSI Model.
 
 Credit: <https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier>
 
-![N-tier logical layers and physical tiers](assets/images/slide-8-img1.png)
+<img width="620" alt="N-tier logical layers and physical tiers" src="assets/images/slide-8-img1.png">
 
-![N-tier deployment across DMZ, web, business and data tiers](assets/images/slide-8-img2.png)
+<img width="760" alt="N-tier deployment across DMZ, web, business and data tiers" src="assets/images/slide-8-img2.png">
 
 ## What is SOAP?
 
@@ -103,13 +103,13 @@ Credit: <https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-
 
 **One-Way Message:**
 
-![One-way SOAP message from sender to receiver over any communications protocol](assets/images/slide-10-img1.png)
+<img width="520" alt="One-way SOAP message from sender to receiver over any communications protocol" src="assets/images/slide-10-img1.png">
 
 ## What is SOAP? Continued
 
 **Request/Response**
 
-![SOAP request and response message exchange between sender and receiver](assets/images/slide-11-img1.png)
+<img width="460" alt="SOAP request and response message exchange between sender and receiver" src="assets/images/slide-11-img1.png">
 
 **SOAP Message Format** — a SOAP message consists of three parts:
 
@@ -406,11 +406,11 @@ Host: example.org
 
 ## Standard Request Headers
 
-![Table of standard request headers: Authorization, Date, Accept, Accept-Encoding, Accept-Language, Accept-Charset, Content-Type, Prefer, If-Match/If-None-Match/If-Range](assets/images/slide-33-img1.png)
+<img width="760" alt="Table of standard request headers: Authorization, Date, Accept, Accept-Encoding, Accept-Language, Accept-Charset, Content-Type, Prefer, If-Match/If-None-Match/If-Range" src="assets/images/slide-33-img1.png">
 
 ## Standard Response Headers
 
-![Table of standard response headers: Date, Content-Type, Content-Encoding, Preference-Applied, ETag](assets/images/slide-34-img1.png)
+<img width="680" alt="Table of standard response headers: Date, Content-Type, Content-Encoding, Preference-Applied, ETag" src="assets/images/slide-34-img1.png">
 
 ## REST Maturity Model
 
@@ -419,7 +419,7 @@ Host: example.org
 - **Level 2:** Multiple HTTP methods, proper error code responses
 - **Level 3:** HATEOAS (Hypertext As The Engine Of Application State)
 
-![Richardson Maturity Model: from the Swamp of POX up to the Glory of REST](assets/images/slide-35-img1.png)
+<img width="600" alt="Richardson Maturity Model: from the Swamp of POX up to the Glory of REST" src="assets/images/slide-35-img1.png">
 
 Reference: <https://martinfowler.com/articles/richardsonMaturityModel.html>
 
@@ -506,31 +506,31 @@ Reference: <https://www.crummy.com/writing/speaking/2008-QCon/act3.html>
 
 ## OAuth Example — "Log in with Facebook"
 
-![OAuth consent dialog: "Log in with Facebook" — ABC Service will receive your public profile, friend list and Timeline posts](assets/images/slide-40-img1.png)
+<img width="460" alt="OAuth consent dialog: &quot;Log in with Facebook&quot; — ABC Service will receive your public profile, friend list and Timeline posts" src="assets/images/slide-40-img1.png">
 
 ## OAuth Flow — Photo Print Example (Steps 1–4)
 
-![OAuth flow steps 1-4: user requests photo printing service, which redirects to the authorization server](assets/images/slide-41-img1.png)
+<img width="330" alt="OAuth flow steps 1-4: user requests photo printing service, which redirects to the authorization server" src="assets/images/slide-41-img1.png">
 
-![OAuth flow step 2](assets/images/slide-41-img2.png)
+<img width="330" alt="OAuth flow step 2" src="assets/images/slide-41-img2.png">
 
-![OAuth flow step 3](assets/images/slide-41-img3.png)
+<img width="330" alt="OAuth flow step 3" src="assets/images/slide-41-img3.png">
 
-![OAuth flow step 4](assets/images/slide-41-img4.png)
+<img width="330" alt="OAuth flow step 4" src="assets/images/slide-41-img4.png">
 
 ## OAuth Flow — Photo Print Example (Steps 5–8)
 
-![OAuth flow steps 5-8: auth token and access token exchange, API call to Google Drive](assets/images/slide-42-img1.png)
+<img width="330" alt="OAuth flow steps 5-8: auth token and access token exchange, API call to Google Drive" src="assets/images/slide-42-img1.png">
 
-![OAuth flow step 6](assets/images/slide-42-img2.png)
+<img width="330" alt="OAuth flow step 6" src="assets/images/slide-42-img2.png">
 
-![OAuth flow step 7](assets/images/slide-42-img3.png)
+<img width="330" alt="OAuth flow step 7" src="assets/images/slide-42-img3.png">
 
-![OAuth flow step 8](assets/images/slide-42-img4.png)
+<img width="330" alt="OAuth flow step 8" src="assets/images/slide-42-img4.png">
 
 ## OAuth Flow — Photo Print Example (Step 9)
 
-![OAuth flow step 9: photo printing service reads the photo from Google Drive](assets/images/slide-43-img1.png)
+<img width="420" alt="OAuth flow step 9: photo printing service reads the photo from Google Drive" src="assets/images/slide-43-img1.png">
 
 ## Terminologies
 
@@ -609,7 +609,7 @@ Refer to: <https://www.graphql-java.com/tutorials/getting-started-with-spring-bo
 - A data fetcher can be any ORM, collection of objects, etc.
 - **GraphQL Provider** — instantiates the defined schema and binds the data fetchers
 
-![GraphQL for Java build flow: Schema file parsed into TypeDefinitionRegistry, Data fetchers registered as Runtime Wiring, combined into an executable GraphQLSchema, then built into GraphQL](assets/images/slide-49-img1.png)
+<img width="600" alt="GraphQL for Java build flow: Schema file parsed into TypeDefinitionRegistry, Data fetchers registered as Runtime Wiring, combined into an executable GraphQLSchema, then built into GraphQL" src="assets/images/slide-49-img1.png">
 
 ## GraphQL — REST vs GraphQL
 
@@ -627,15 +627,15 @@ Refer to: <https://www.graphql-java.com/tutorials/getting-started-with-spring-bo
 
 ## Model Companies
 
-![Model companies: Netflix, Facebook, Amazon](assets/images/slide-52-img1.png)
+<img width="520" alt="Model companies: Netflix, Facebook, Amazon" src="assets/images/slide-52-img1.png">
 
 ## Life In a Monolith
 
-![Life in a monolith: frontend and backend developers, multiple clients calling a single API over one Implementation and Database](assets/images/slide-53-img1.png)
+<img width="620" alt="Life in a monolith: frontend and backend developers, multiple clients calling a single API over one Implementation and Database" src="assets/images/slide-53-img1.png">
 
 ## Code First Approach
 
-![Code first: code in the IDE, check-in to the source repository, deploy; the API development environment consumes it to write tests, debug and document](assets/images/slide-54-img1.png)
+<img width="680" alt="Code first: code in the IDE, check-in to the source repository, deploy; the API development environment consumes it to write tests, debug and document" src="assets/images/slide-54-img1.png">
 
 ## Three Principles of API First Design
 
@@ -645,11 +645,11 @@ Refer to: <https://www.graphql-java.com/tutorials/getting-started-with-spring-bo
 
 ## An API First Approach
 
-![An API first approach: frontend developers work against API mocks per client while backend developers build the implementation and database independently](assets/images/slide-56-img1.png)
+<img width="680" alt="An API first approach: frontend developers work against API mocks per client while backend developers build the implementation and database independently" src="assets/images/slide-56-img1.png">
 
 ## When the API Comes First
 
-![When the API comes first: the API development environment designs, mocks and writes tests first, then code-gen to the IDE, check-in to the source repository, and deploy](assets/images/slide-57-img1.png)
+<img width="720" alt="When the API comes first: the API development environment designs, mocks and writes tests first, then code-gen to the IDE, check-in to the source repository, and deploy" src="assets/images/slide-57-img1.png">
 
 ## The Jeff Bezos Mandate
 
@@ -685,15 +685,15 @@ Refer to: <https://www.graphql-java.com/tutorials/getting-started-with-spring-bo
 
 ## Planning the Shift
 
-![Example API-first process: Proposal → Align → Review → Design → Verify → Develop → Deploy. Used by PayPal.](assets/images/slide-62-img1.png)
+<img width="680" alt="Example API-first process: Proposal → Align → Review → Design → Verify → Develop → Deploy. Used by PayPal." src="assets/images/slide-62-img1.png">
 
 ## Conceptualizing the Service: The Top-Down Approach
 
-![Top-down approach: business need and consumer need drive an API layer that serves Web, Mobile, IoT devices and service components, backed by database, backend language and application servers](assets/images/slide-63-img1.png)
+<img width="580" alt="Top-down approach: business need and consumer need drive an API layer that serves Web, Mobile, IoT devices and service components, backed by database, backend language and application servers" src="assets/images/slide-63-img1.png">
 
 ## Developing the Service
 
-![Developing the service tooling: SwaggerHub for design and documentation, ServiceV Pro for mocking and virtualization, SoapUI for development and testing](assets/images/slide-64-img1.png)
+<img width="580" alt="Developing the service tooling: SwaggerHub for design and documentation, ServiceV Pro for mocking and virtualization, SoapUI for development and testing" src="assets/images/slide-64-img1.png">
 
 ## The Platform for API First
 
@@ -703,11 +703,11 @@ SwaggerHub is the API design and documentation platform built for teams to drive
 - Centralized, secure collaboration
 - Hosted, interactive documentation
 
-![SwaggerHub platform benefits: faster standardized design, centralized secure collaboration, hosted interactive documentation](assets/images/slide-65-img1.png)
+<img width="640" alt="SwaggerHub platform benefits: faster standardized design, centralized secure collaboration, hosted interactive documentation" src="assets/images/slide-65-img1.png">
 
 ## Resource: Employee — GET and POST
 
-![Resource: Employee. GET gives info for an array of employees (query parameters bodyLimit, pageLimit; responses 200 payload with ID, Name, Title). POST allows posting info of a new employee (payload ID, Name, Title; responses 200).](assets/images/slide-66-img1.png)
+<img width="760" alt="Resource: Employee. GET gives info for an array of employees (query parameters bodyLimit, pageLimit; responses 200 payload with ID, Name, Title). POST allows posting info of a new employee (payload ID, Name, Title; responses 200)." src="assets/images/slide-66-img1.png">
 
 ## Other Optional Topics
 
@@ -783,7 +783,7 @@ Prevention:
 
 ## Capture and Replay Attacks
 
-![Man-in-the-middle capture and replay: attacker sniffs the original connection between victim and server and replays MITM traffic](assets/images/slide-73-img1.png)
+<img width="640" alt="Man-in-the-middle capture and replay: attacker sniffs the original connection between victim and server and replays MITM traffic" src="assets/images/slide-73-img1.png">
 
 - Because web messages are transmitted over the Internet, they are prone to man-in-the-middle attacks.
 - For example, a hacker may capture and replay a SOAP request to make a monetary transfer, or
@@ -819,7 +819,7 @@ Prevention:
 - A **Denial-of-Service (DoS) attack** is an attack meant to shut down a machine or network, making it inaccessible to its intended users.
 - DoS attacks accomplish this by flooding the target with traffic, or sending it information that triggers a crash.
 
-![DoS attack: an attacker directs a botnet to flood a targeted victim with HTTP GET /index.php requests](assets/images/slide-76-img1.png)
+<img width="580" alt="DoS attack: an attacker directs a botnet to flood a targeted victim with HTTP GET /index.php requests" src="assets/images/slide-76-img1.png">
 
 ## Rules for Securing Web-Services
 
