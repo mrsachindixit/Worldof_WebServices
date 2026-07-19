@@ -6,6 +6,10 @@
 
 ## Basics
 
+<table>
+<tr>
+<td valign="top">
+
 - Services
 - Web Services
 - Interface
@@ -18,7 +22,14 @@
 
 *What is the definition of the above? And what is the difference?*
 
+</td>
+<td valign="top">
+
 <img width="720" alt="Enterprise Integration Patterns overview" src="assets/images/slide-2-img1.png">
+
+</td>
+</tr>
+</table>
 
 ## Basics Again
 
@@ -27,6 +38,10 @@ The OSI Model.
 <img width="620" alt="OSI Model layers" src="assets/images/slide-3-img1.png">
 
 ## 2-Tier Architecture
+
+<table>
+<tr>
+<td valign="top">
 
 - **Client Tier**
   - The user interface and application programs are run on the client side
@@ -40,9 +55,20 @@ The OSI Model.
   - Performance degrades with scale
   - Data integrity issues due to race conditions
 
+</td>
+<td valign="top">
+
 <img width="520" alt="2-tier architecture diagram" src="assets/images/slide-4-img1.jpg">
 
+</td>
+</tr>
+</table>
+
 ## 3-Tier Architecture
+
+<table>
+<tr>
+<td valign="top">
 
 - **Presentation tier**
   - Represents the clients.
@@ -54,7 +80,14 @@ The OSI Model.
   - Database server.
   - MySQL, MongoDB, SQLite, PostgreSQL
 
+</td>
+<td valign="top">
+
 <img width="680" alt="3-tier architecture diagram" src="assets/images/slide-5-img1.jpg">
+
+</td>
+</tr>
+</table>
 
 ## 3-Tier Architecture Continued
 
@@ -76,6 +109,10 @@ The OSI Model.
 
 ## N-Tier Era
 
+<table>
+<tr>
+<td valign="top">
+
 - Logical Layers
 - Physical Tiers
 - Clustered Scalability
@@ -85,9 +122,16 @@ The OSI Model.
 
 Credit: <https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier>
 
+</td>
+<td valign="top">
+
 <img width="620" alt="N-tier logical layers and physical tiers" src="assets/images/slide-8-img1.png">
 
 <img width="760" alt="N-tier deployment across DMZ, web, business and data tiers" src="assets/images/slide-8-img2.png">
+
+</td>
+</tr>
+</table>
 
 ## What is SOAP?
 
